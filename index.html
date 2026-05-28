@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<link rel="shortcut icon" href="/images/cmbr-sig.svg">
+	<link rel="stylesheet" type="text/css" href="/styles.css" media="screen" />
+	<script src="djvu.js"></script>
+	<script src="djvu_viewer.js"></script>
+	<script src="cmbr.js"></script>
+
+	<title>Camberdoc</title>
+</head>
+
+<body data-theme="dark">
+	<div class="cmbr-grid">
+		<div></div>
+
+
+
+		<div class="cmbr-item cmbr-item-center">
+			<h2>From Heic to Jpg</h2>
+			<i>multer then heic 2 jpeg</i>
+			<form action="/photos/upload" method="post" enctype="multipart/form-data">
+				<input type="file" name="heic-photo" />
+				<input type="text" name="photo-text" />
+				<input type="submit" value="Get me heic to jpg!" class="trigger-box" />
+			</form>
+			<hr class="hr-push-down">
+		</div>
+		<hr class="hr-push-up">
+		<hr class="hr-push-up">
+
+		<div class="cmbr-item cmbr-item-center">
+			<h2>DjVu Viewer</h2>
+			<hr>
+			<div id="for_viewer"></div>
+			<hr>
+		</div>
+
+		<hr class="hr-push-up">
+		<hr class="hr-push-up">
+
+		<div class="cmbr-item cmbr-item-center">
+			<h2>Any Item Upload</h2>
+			<form action="/stats" enctype="multipart/form-data" method="post">
+				<div class="form-group">
+					<input type="file" class="form-control-file" name="uploaded_file" />
+					<input type="text" class="form-control" placeholder="Number of speakers" name="nspeakers" />
+					<input type="submit" value="Get me the stats!" class="trigger-box" />
+				</div>
+			</form>
+			<hr class="hr-push-down">
+		</div>
+
+		<hr class="hr-push-up">
+		<hr class="hr-push-up">
+
+		<div class="cmbr-item cmbr-item-center">
+			<h2>Heic Convert</h2>
+			<i>heic function, then multer</i>
+			<form action="/photos/experiment" method="post" enctype="multipart/form-data">
+				<input type="file" name="heic-photo" />
+				<input type="text" name="photo-text" />
+				<input type="submit" value="Get me heic to jpg!" class="trigger-box" />
+			</form>
+			<hr class="hr-push-down">
+		</div>
+
+		<hr class="hr-push-up">
+
+	</div>
+</body>
+
+</html>

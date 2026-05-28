@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "heic-convert": "^2.1.0",
+    "multer": "^2.1.1"
+  }
+}
